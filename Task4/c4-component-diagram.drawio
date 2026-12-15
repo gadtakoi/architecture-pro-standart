@@ -1,0 +1,240 @@
+<mxfile host="Electron">
+  <diagram id="cmp" name="Диаграмма компонентов (C4)">
+    <mxGraphModel dx="1492" dy="848" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1960" pageHeight="1036" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cmp-1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;fontSize=20;fontFamily=Helvetica;fontStyle=1;fontColor=#000000;" value="Диаграмма компонентов (C4, уровень 3). Передача ставок в кол-центры — изменения к MVP" vertex="1">
+          <mxGeometry height="30" width="1880" x="40" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=visible;fontFamily=Helvetica;fontColor=#000000;" value="&lt;div style=&quot;font-size:11px;text-align:left;color:#000000;&quot;&gt;В каждой системе показаны только компоненты, через которые ставки доходят до кол-центров. Адаптер АБС и Kafka — существующий путь ставок из MVP.&lt;/div&gt;&lt;div style=&quot;font-size:11px;text-align:left;color:#000000;margin-top:1px;&quot;&gt;Подписи на линиях: что передаётся, номер Use Case из ADR; цвет линии — механизм передачи.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="29" width="1880" x="40" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-3" parent="1" style="rounded=0;fillColor=none;strokeColor=#1a56b0;strokeWidth=1.6;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=16;spacingRight=16;spacingTop=16;spacingBottom=16;align=left;verticalAlign=top;fontColor=#000000;" value="&lt;div style=&quot;font-size:15px;text-align:left;color:#000000;&quot;&gt;&lt;b&gt;АБС&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="250" width="290" x="40" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-4" parent="1" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=8;spacingRight=8;spacingTop=8;spacingBottom=8;align=center;verticalAlign=middle;fontColor=#000000;" value="&lt;div style=&quot;font-size:12.5px;color:#000000;&quot;&gt;&lt;b&gt;Ставки в АБС&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;color:#000000;margin-top:2px;&quot;&gt;модуль «Депозиты», Oracle&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="250" x="60" y="259" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-5" parent="1" style="rounded=1;arcSize=10;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.2;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=8;spacingRight=8;spacingTop=8;spacingBottom=8;align=center;verticalAlign=middle;fontColor=#000000;" value="&lt;div style=&quot;font-size:12.5px;color:#000000;&quot;&gt;&lt;b&gt;Адаптер АБС&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;color:#000000;margin-top:2px;&quot;&gt;новое: снимок ставок раз в сутки&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="250" x="60" y="353" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-6" parent="1" style="rounded=1;arcSize=10;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.2;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=8;spacingRight=8;spacingTop=8;spacingBottom=8;align=center;verticalAlign=middle;fontColor=#000000;" value="&lt;div style=&quot;font-size:11px;color:#000000;&quot;&gt;&lt;b&gt;Менеджер бэк-офиса депозитов&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="250" x="60" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-7" parent="1" style="rounded=1;arcSize=10;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=1.2;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=8;spacingRight=8;spacingTop=8;spacingBottom=8;align=center;verticalAlign=middle;fontColor=#000000;" value="&lt;div style=&quot;font-size:12.5px;color:#000000;&quot;&gt;&lt;b&gt;Apache Kafka&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;color:#000000;margin-top:2px;&quot;&gt;топик deposit-rates&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;color:#000000;&quot;&gt;существующая очередь&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="180" x="490" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-8" parent="1" style="rounded=0;fillColor=none;strokeColor=#1a56b0;strokeWidth=1.6;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=16;spacingRight=16;spacingTop=16;spacingBottom=16;align=left;verticalAlign=top;fontColor=#000000;" value="&lt;div style=&quot;font-size:15px;text-align:left;color:#000000;&quot;&gt;&lt;b&gt;Интернет-банк&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="730" width="460" x="870" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-9" parent="1" style="rounded=1;arcSize=6;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=1.2;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=14;spacingRight=14;spacingTop=14;spacingBottom=14;align=left;verticalAlign=top;fontColor=#000000;" value="&lt;div style=&quot;font-size:13px;text-align:left;color:#000000;&quot;&gt;&lt;b&gt;Депозитный сервис&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;text-align:left;color:#000000;margin-top:1px;&quot;&gt;Java Spring Boot · MS SQL · существует в MVP&lt;/div&gt;" vertex="1">
+          <mxGeometry height="360" width="420" x="890" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-10" parent="1" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=8;spacingRight=8;spacingTop=8;spacingBottom=8;align=center;verticalAlign=middle;fontColor=#000000;" value="&lt;div style=&quot;font-size:12.5px;color:#000000;&quot;&gt;&lt;b&gt;Копия ставок&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;color:#000000;margin-top:2px;&quot;&gt;базовые и персональные ставки&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;color:#000000;&quot;&gt;обновляется событиями из Kafka&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="380" x="910" y="353" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-11" parent="1" style="rounded=1;arcSize=10;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=1.2;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=8;spacingRight=8;spacingTop=8;spacingBottom=8;align=center;verticalAlign=middle;fontColor=#000000;" value="&lt;div style=&quot;font-size:12.5px;color:#000000;&quot;&gt;&lt;b&gt;REST API базовых ставок&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;color:#000000;margin-top:2px;&quot;&gt;базовые ставки, время обновления,&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;color:#000000;&quot;&gt;признак «требуют проверки»&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="380" x="910" y="459" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-12" parent="1" style="rounded=1;arcSize=6;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=1.2;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=14;spacingRight=14;spacingTop=14;spacingBottom=14;align=left;verticalAlign=top;fontColor=#000000;" value="&lt;div style=&quot;font-size:13px;text-align:left;color:#000000;&quot;&gt;&lt;b&gt;Выгрузка ставок&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;text-align:left;color:#000000;margin-top:1px;&quot;&gt;новый узел в ДМЗ · Java Spring Boot · команда банка&lt;/div&gt;" vertex="1">
+          <mxGeometry height="250" width="420" x="890" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-13" parent="1" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=1.2;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=8;spacingRight=8;spacingTop=8;spacingBottom=8;align=center;verticalAlign=middle;fontColor=#000000;" value="&lt;div style=&quot;font-size:12.5px;color:#000000;&quot;&gt;&lt;b&gt;Формирование файла&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;color:#000000;margin-top:2px;&quot;&gt;CSV и контрольный файл&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="160" x="1130" y="713" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-14" parent="1" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=1.2;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=8;spacingRight=8;spacingTop=8;spacingBottom=8;align=center;verticalAlign=middle;fontColor=#000000;" value="&lt;div style=&quot;font-size:12.5px;color:#000000;&quot;&gt;&lt;b&gt;SFTP-клиент&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;color:#000000;margin-top:2px;&quot;&gt;повторы, журнал&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="160" x="1130" y="809" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-15" parent="1" style="rounded=0;fillColor=none;strokeColor=#9673a6;strokeWidth=1.6;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=16;spacingRight=16;spacingTop=16;spacingBottom=16;align=left;verticalAlign=top;fontColor=#000000;" value="&lt;div style=&quot;font-size:15px;text-align:left;color:#000000;&quot;&gt;&lt;b&gt;Система кол-центра&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;text-align:left;color:#000000;margin-top:1px;&quot;&gt;платформа подрядчика&lt;/div&gt;" vertex="1">
+          <mxGeometry height="385" width="420" x="1500" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-16" parent="1" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=1.2;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=8;spacingRight=8;spacingTop=8;spacingBottom=8;align=center;verticalAlign=middle;fontColor=#000000;" value="&lt;div style=&quot;font-size:12.5px;color:#000000;&quot;&gt;&lt;b&gt;Экран «Ставки»&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;color:#000000;margin-top:2px;&quot;&gt;рабочее место сотрудника · React&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="380" x="1520" y="259" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-17" parent="1" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=1.2;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=8;spacingRight=8;spacingTop=8;spacingBottom=8;align=center;verticalAlign=middle;fontColor=#000000;" value="&lt;div style=&quot;font-size:12.5px;color:#000000;&quot;&gt;&lt;b&gt;Модуль ставок&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;color:#000000;margin-top:2px;&quot;&gt;Java Spring Boot · кэш на 5 минут&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="380" x="1520" y="459" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-18" parent="1" style="rounded=1;arcSize=10;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.2;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=8;spacingRight=8;spacingTop=8;spacingBottom=8;align=center;verticalAlign=middle;fontColor=#000000;" value="&lt;div style=&quot;font-size:11px;color:#000000;&quot;&gt;&lt;b&gt;Сотрудник кол-центра&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="380" x="1520" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-19" parent="1" style="rounded=0;fillColor=none;strokeColor=#666666;strokeWidth=1.6;dashed=1;dashPattern=6 4;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=8;spacingRight=8;spacingTop=8;spacingBottom=8;align=left;verticalAlign=top;fontColor=#000000;" value="&lt;div style=&quot;font-size:13px;text-align:left;color:#000000;&quot;&gt;&lt;b&gt;Система партнёрского кол-центра&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;text-align:left;color:#000000;margin-top:1px;&quot;&gt;внешняя система партнёра&lt;/div&gt;" vertex="1">
+          <mxGeometry height="138" width="420" x="1500" y="762" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-20" parent="1" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=1.2;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=8;spacingRight=8;spacingTop=8;spacingBottom=8;align=center;verticalAlign=middle;fontColor=#000000;" value="&lt;div style=&quot;font-size:12.5px;color:#000000;&quot;&gt;&lt;b&gt;Приём файла&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;color:#000000;margin-top:2px;&quot;&gt;SFTP-сервер партнёра&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="150" x="1520" y="809" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-21" parent="1" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#82b366;strokeWidth=1.2;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=8;spacingRight=8;spacingTop=8;spacingBottom=8;align=center;verticalAlign=middle;fontColor=#000000;" value="&lt;div style=&quot;font-size:12.5px;color:#000000;&quot;&gt;&lt;b&gt;Загрузка ставок&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;color:#000000;margin-top:2px;&quot;&gt;проверка файла,&lt;/div&gt;&lt;div style=&quot;font-size:10.5px;color:#000000;&quot;&gt;показ сотруднику&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="150" x="1750" y="809" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-22" parent="1" style="rounded=1;arcSize=10;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.2;whiteSpace=wrap;html=1;fontFamily=Helvetica;spacing=0;spacingLeft=8;spacingRight=8;spacingTop=8;spacingBottom=8;align=center;verticalAlign=middle;fontColor=#000000;" value="&lt;div style=&quot;font-size:11px;color:#000000;&quot;&gt;&lt;b&gt;Сотрудник партнёрского&lt;br&gt;кол-центра&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="190" x="1730" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-23" edge="1" parent="1" source="cmp-6" style="edgeStyle=none;html=1;endArrow=open;endFill=0;strokeWidth=1.5;strokeColor=#555555;labelBackgroundColor=#ffffff;fontSize=10;fontFamily=Helvetica;fontColor=#000000;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;" target="cmp-4" value="&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;UC-1&lt;/div&gt;&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;ведёт ставки&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.514" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-24" edge="1" parent="1" source="cmp-4" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.4;strokeColor=#444444;labelBackgroundColor=#ffffff;fontSize=10;fontFamily=Helvetica;fontColor=#000000;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;" target="cmp-5" value="&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;выгружает изменения&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-25" edge="1" parent="1" source="cmp-5" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#d79b00;labelBackgroundColor=#ffffff;fontSize=10;fontFamily=Helvetica;fontColor=#000000;exitX=1.0000;exitY=0.5000;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.5000;entryDx=0;entryDy=0;" target="cmp-7" value="&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;изменения ставок&lt;/div&gt;&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;и снимок раз в сутки&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.1111" as="geometry">
+            <mxPoint y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-26" edge="1" parent="1" source="cmp-7" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#d79b00;labelBackgroundColor=#ffffff;fontSize=10;fontFamily=Helvetica;fontColor=#000000;exitX=1.0000;exitY=0.5000;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.5000;entryDx=0;entryDy=0;" target="cmp-10" value="&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;UC-1&lt;/div&gt;&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;ставки&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.1667" as="geometry">
+            <mxPoint y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-27" edge="1" parent="1" source="cmp-11" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.4;strokeColor=#444444;labelBackgroundColor=none;fontSize=10;fontFamily=Helvetica;fontColor=#000000;exitX=0.5000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=1.0000;entryDx=0;entryDy=0;" target="cmp-10" value="&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;читает копию&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-28" edge="1" parent="1" source="cmp-17" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#2d7600;labelBackgroundColor=#ffffff;fontSize=10;fontFamily=Helvetica;fontColor=#000000;exitX=0.0000;exitY=0.5000;exitDx=0;exitDy=0;entryX=1.0000;entryY=0.5000;entryDx=0;entryDy=0;" target="cmp-11" value="&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;базовые ставки&lt;/div&gt;&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;UC-2, UC-5&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.087" as="geometry">
+            <mxPoint y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-29" edge="1" parent="1" source="cmp-17" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.4;strokeColor=#444444;labelBackgroundColor=#ffffff;fontSize=10;fontFamily=Helvetica;fontColor=#000000;exitX=0.5000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=1.0000;entryDx=0;entryDy=0;" target="cmp-16" value="&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;ставки из кэша&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-30" edge="1" parent="1" source="cmp-18" style="edgeStyle=none;html=1;endArrow=open;endFill=0;strokeWidth=1.5;strokeColor=#555555;labelBackgroundColor=#ffffff;fontSize=10;fontFamily=Helvetica;fontColor=#000000;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;" target="cmp-16" value="&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;UC-2&lt;/div&gt;&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;смотрит ставки&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.514" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-31" edge="1" parent="1" source="cmp-13" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#2d7600;labelBackgroundColor=none;fontSize=10;fontFamily=Helvetica;fontColor=#000000;exitX=0.5000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.7895;entryY=1.0000;entryDx=0;entryDy=0;" target="cmp-11" value="&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;базовые ставки,&lt;/div&gt;&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;опрос раз в 10 минут&lt;/div&gt;&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;UC-3, UC-5&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.5312" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-32" edge="1" parent="1" source="cmp-13" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.4;strokeColor=#444444;labelBackgroundColor=none;fontSize=10;fontFamily=Helvetica;fontColor=#000000;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;" target="cmp-14" value="&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;файлы&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="24" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-33" edge="1" parent="1" source="cmp-14" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#8064a2;labelBackgroundColor=#ffffff;fontSize=10;fontFamily=Helvetica;fontColor=#000000;exitX=1.0000;exitY=0.5000;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.5000;entryDx=0;entryDy=0;" target="cmp-20" value="&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;UC-3&lt;/div&gt;&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;файл со ставками&lt;/div&gt;&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;SFTP&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.087" as="geometry">
+            <mxPoint y="-26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-34" edge="1" parent="1" source="cmp-20" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.4;strokeColor=#444444;labelBackgroundColor=#ffffff;fontSize=10;fontFamily=Helvetica;fontColor=#000000;exitX=1.0000;exitY=0.5000;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.5000;entryDx=0;entryDy=0;" target="cmp-21" value="&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;файл&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-35" edge="1" parent="1" source="cmp-22" style="edgeStyle=none;html=1;endArrow=open;endFill=0;strokeWidth=1.5;strokeColor=#555555;labelBackgroundColor=#ffffff;fontSize=10;fontFamily=Helvetica;fontColor=#000000;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;" target="cmp-21" value="&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;UC-4&lt;/div&gt;&lt;div style=&quot;font-size:10px;text-align:center;color:#000000;&quot;&gt;смотрит ставки&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.4947" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-36" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#2d7600;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="971" as="sourcePoint" />
+            <mxPoint x="90" y="971" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-37" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;fontSize=10.5;fontFamily=Helvetica;fontColor=#000000;" value="REST API" vertex="1">
+          <mxGeometry height="22" width="52" x="100" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-38" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#d79b00;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="182" y="971" as="sourcePoint" />
+            <mxPoint x="232" y="971" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-39" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;fontSize=10.5;fontFamily=Helvetica;fontColor=#000000;" value="через Kafka" vertex="1">
+          <mxGeometry height="22" width="62" x="242" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-40" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.6;strokeColor=#8064a2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="333" y="971" as="sourcePoint" />
+            <mxPoint x="383" y="971" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-41" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;fontSize=10.5;fontFamily=Helvetica;fontColor=#000000;" value="файл по SFTP" vertex="1">
+          <mxGeometry height="22" width="74" x="393" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-42" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeWidth=1.4;strokeColor=#444444;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="498" y="971" as="sourcePoint" />
+            <mxPoint x="548" y="971" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-43" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;fontSize=10.5;fontFamily=Helvetica;fontColor=#000000;" value="внутри системы" vertex="1">
+          <mxGeometry height="22" width="82" x="558" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-44" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=open;endFill=0;strokeWidth=1.5;strokeColor=#555555;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="670" y="971" as="sourcePoint" />
+            <mxPoint x="720" y="971" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cmp-45" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;fontSize=10.5;fontFamily=Helvetica;fontColor=#000000;" value="действие человека" vertex="1">
+          <mxGeometry height="22" width="97" x="730" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-46" parent="1" style="rounded=1;arcSize=20;html=1;fillColor=#ffffff;strokeColor=#82b366;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="14" width="20" x="40" y="992" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-47" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;fontSize=10.5;fontFamily=Helvetica;fontColor=#000000;" value="новый компонент" vertex="1">
+          <mxGeometry height="22" width="89" x="66" y="988" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-48" parent="1" style="rounded=1;arcSize=20;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="14" width="20" x="175" y="992" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-49" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;fontSize=10.5;fontFamily=Helvetica;fontColor=#000000;" value="существующий, дорабатывается" vertex="1">
+          <mxGeometry height="22" width="165" x="201" y="988" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-50" parent="1" style="rounded=1;arcSize=20;html=1;fillColor=#ffffff;strokeColor=#666666;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="14" width="20" x="386" y="992" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-51" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;fontSize=10.5;fontFamily=Helvetica;fontColor=#000000;" value="существующий, не меняется" vertex="1">
+          <mxGeometry height="22" width="144" x="412" y="988" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-52" parent="1" style="rounded=1;arcSize=20;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="14" width="20" x="576" y="992" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-53" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;fontSize=10.5;fontFamily=Helvetica;fontColor=#000000;" value="системы банка" vertex="1">
+          <mxGeometry height="22" width="77" x="602" y="988" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-54" parent="1" style="rounded=1;arcSize=20;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="14" width="20" x="699" y="992" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-55" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;fontSize=10.5;fontFamily=Helvetica;fontColor=#000000;" value="новый контейнер" vertex="1">
+          <mxGeometry height="22" width="88" x="725" y="988" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-56" parent="1" style="rounded=1;arcSize=20;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="14" width="20" x="832" y="992" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-57" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;fontSize=10.5;fontFamily=Helvetica;fontColor=#000000;" value="очередь сообщений" vertex="1">
+          <mxGeometry height="22" width="102" x="858" y="988" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-58" parent="1" style="rounded=1;arcSize=20;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="14" width="20" x="981" y="992" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-59" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;fontSize=10.5;fontFamily=Helvetica;fontColor=#000000;" value="платформа подрядчика" vertex="1">
+          <mxGeometry height="22" width="120" x="1007" y="988" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-60" parent="1" style="rounded=1;arcSize=20;html=1;fillColor=#f5f5f5;strokeColor=#666666;dashed=1;dashPattern=6 4;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="14" width="20" x="1147" y="992" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-61" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;fontSize=10.5;fontFamily=Helvetica;fontColor=#000000;" value="внешняя система" vertex="1">
+          <mxGeometry height="22" width="90" x="1173" y="988" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-62" parent="1" style="rounded=1;arcSize=20;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#000000;" value="" vertex="1">
+          <mxGeometry height="14" width="20" x="1282" y="992" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp-63" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;fontSize=10.5;fontFamily=Helvetica;fontColor=#000000;" value="люди" vertex="1">
+          <mxGeometry height="22" width="30" x="1308" y="988" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
